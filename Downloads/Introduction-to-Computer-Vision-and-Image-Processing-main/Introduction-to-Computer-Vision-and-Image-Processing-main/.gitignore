@@ -1,0 +1,5 @@
+echo node_modules/ > .gitignore
+echo *.zip >> .gitignore
+echo __pycache__/ >> .gitignore
+echo .ipynb_checkpoints/ >> .gitignore
+echo */Downloads/* >> .gitignore
